@@ -1,0 +1,12 @@
+# Redirect only the legacy Netlify hostname. GitHub Pages remains the origin.
+[[redirects]]
+  from = "https://daymark-studio.netlify.app/"
+  to = "https://www.daymark-studio.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://daymark-studio.netlify.app/*"
+  to = "https://www.daymark-studio.com/:splat"
+  status = 301
+  force = true
